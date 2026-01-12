@@ -1,0 +1,26 @@
+# Environment files
+.env
+.env.local
+.env.*.local
+*.env
+
+# Firebase credentials
+serviceAccountKey.json
+firebase-adminsdk*.json
+*-firebase-adminsdk-*.json
+
+# API Keys / Secrets
+*.pem
+*.key
+secrets/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Dependencies
+node_modules/
+
+# Logs
+*.log
+logs/
