@@ -117,7 +117,7 @@ A modern, AI-powered recipe generator web application that creates personalized 
 
 ### Key Architectural Decisions
 
-- **Monorepo Structure**: Frontend and backend in single repository
+- **Multi-Package Repository**: Frontend and backend colocated in a single repository
 - **Type Safety**: Shared validation schemas between frontend/backend
 - **Stateless Authentication**: JWT-based Firebase tokens
 - **Optimistic Updates**: Immediate UI feedback with rollback
@@ -196,7 +196,7 @@ You'll also need accounts for:
    NODE_ENV=development
 
    # CORS Origins (comma-separated)
-   ALLOWED_ORIGINS=http://localhost:5173,http://localhost:3000
+   ALLOWED_ORIGINS=http://localhost:8000,http://localhost:3000
 
    # Rate Limiting
    RATE_LIMIT_WINDOW_MS=900000
